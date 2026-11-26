@@ -64,7 +64,8 @@
       "^https://priorityit\\.co\\.uk(?:[/?#]|$)",
       "^https://interactions\\.signin\\.education\\.gov\\.uk(?:[/?#]|$)",
       "^https://identity\\.auth\\.britishgas\\.co\\.uk(?:[/?#]|$)",
-      "^https://login\\.segen\\.com/4e0d9edb\\-1520\\-4b3c\\-b4f7\\-77b966ee73de/login(?:[/?#]|$)"
+      "^https://login\\.segen\\.com/4e0d9edb\\-1520\\-4b3c\\-b4f7\\-77b966ee73de/login(?:[/?#]|$)",
+      "^https://login\\.segen\\.com(?:[/?#]|$)"
     ],
     "context_indicators": {
       "description": "Additional context that indicates legitimate discussion vs phishing",
