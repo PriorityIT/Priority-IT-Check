@@ -63,7 +63,8 @@
       "^https:\\/\\/[^/]*\\.github\\.io(/.*)?$",
       "^https://priorityit\\.co\\.uk(?:[/?#]|$)",
       "^https://interactions\\.signin\\.education\\.gov\\.uk(?:[/?#]|$)",
-      "^https://identity\\.auth\\.britishgas\\.co\\.uk(?:[/?#]|$)"
+      "^https://identity\\.auth\\.britishgas\\.co\\.uk(?:[/?#]|$)",
+      "^https://login\\.segen\\.com(?:[/?#]|$)"
     ],
     "context_indicators": {
       "description": "Additional context that indicates legitimate discussion vs phishing",
